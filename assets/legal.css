@@ -1,0 +1,256 @@
+:root {
+  color-scheme: light dark;
+  --bg: #fffcf5;
+  --card: #fefbf3;
+  --text: #39352d;
+  --muted: #5c5f66;
+  --accent: #738f76;
+  --accent-ours: #8fa1ae;
+  --border: #ccc3b2;
+  --max: 42rem;
+  font-family: 'DM Sans', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  line-height: 1.55;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1a1d1c;
+    --card: #2a2e2c;
+    --text: #fefbf3;
+    --muted: #b8bbbf;
+    --accent: #708f7c;
+    --accent-ours: #697d90;
+    --border: #4a524e;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+}
+
+a {
+  color: var(--accent);
+}
+
+.page {
+  max-width: var(--max);
+  margin: 0 auto;
+  padding: 2rem 1.25rem 3rem;
+}
+
+.hero .eyebrow {
+  margin: 0 0 0.35rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hero h1,
+.article h1 {
+  margin: 0 0 0.75rem;
+  font-size: clamp(1.75rem, 4vw, 2.25rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.lede,
+.article .updated {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+}
+
+.card-list {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.card {
+  display: block;
+  padding: 1rem 1.1rem;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  background: var(--card);
+  text-decoration: none;
+  color: inherit;
+  transition: border-color 0.15s ease;
+}
+
+.card:hover {
+  border-color: var(--accent);
+}
+
+.card h2 {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.article section {
+  margin: 1.75rem 0;
+}
+
+.article h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.15rem;
+}
+
+.article h3 {
+  margin: 1.25rem 0 0.35rem;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.article p,
+.article li {
+  margin: 0.5rem 0;
+  color: var(--text);
+}
+
+.article ul {
+  margin: 0.5rem 0 0.5rem 1.2rem;
+  padding: 0;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+  text-decoration: none;
+}
+
+.footer {
+  margin-top: 2.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+code {
+  font-size: 0.85em;
+}
+
+/* Product marketing landing (index.html) */
+
+.product-hero {
+  padding-bottom: 0.5rem;
+}
+
+.product-hero .brand {
+  margin: 0;
+  font-size: clamp(2rem, 5vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  color: var(--text);
+}
+
+.product-hero .tagline {
+  margin: 0.25rem 0 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.product-hero h1 {
+  margin: 0 0 0.85rem;
+  font-size: clamp(1.35rem, 3.2vw, 1.65rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+}
+
+.cta-row {
+  margin: 1.5rem 0 0.75rem;
+}
+
+.btn {
+  display: inline-block;
+  padding: 0.85rem 1.25rem;
+  border-radius: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: opacity 0.15s ease;
+}
+
+.btn:hover {
+  opacity: 0.92;
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fefbf3;
+}
+
+.cta-note {
+  margin: 0 0 1.75rem;
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.proof {
+  margin: 0.5rem 0 2rem;
+  padding: 1.25rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.proof h2,
+.legal-nav h2 {
+  margin: 0 0 0.85rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.proof-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.proof-list li {
+  margin: 0 0 0.85rem;
+  padding-left: 0.85rem;
+  border-left: 3px solid var(--accent);
+  color: var(--text);
+  font-size: 0.98rem;
+}
+
+.proof-list li:nth-child(2) {
+  border-left-color: var(--accent-ours);
+}
+
+.proof-list li:last-child {
+  margin-bottom: 0;
+}
+
+.legal-nav {
+  margin-top: 0.5rem;
+}
+
+.legal-nav .card h3 {
+  margin: 0 0 0.35rem;
+  font-size: 1.05rem;
+}
+
+.legal-nav .card p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
